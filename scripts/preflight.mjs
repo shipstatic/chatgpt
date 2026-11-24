@@ -205,8 +205,13 @@ let liveVersion;
 
   const doc = await fetch(`${MCP}/.well-known/oauth-protected-resource/gpt`).then((r) => r.json()).catch(() => null);
   const issuer = doc?.authorization_servers?.[0];
-  const as = issuer
-    ? await fetch(`${issuer}/.well-known/oauth-authorization-server`).then((r) => r.json()).catch(() => null)
+  // RFC 8414 §3.1: an issuer with a path has its metadata at the
+  // path-inserted well-known, the form the MCP specification tries first.
+  const metadataUrl = issuer
+    ? `${new URL(issuer).origin}/.well-known/oauth-authorization-server${new URL(issuer).pathname.replace(/\/$/, '')}`
+    : null;
+  const as = metadataUrl
+    ? await fetch(metadataUrl).then((r) => r.json()).catch(() => null)
     : null;
   issuer && as?.issuer === issuer
     ? pass(`  The resource document names the authorization server's issuer exactly (${issuer})`)
