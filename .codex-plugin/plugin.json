@@ -58,7 +58,7 @@
         "commerce_description": "This plugin sells nothing and processes no payments."
       },
       "publication": {
-        "release_notes": "The publishing skill is now the same one ShipStatic ships for coding agents. In Codex, a folder on disk goes online through the ShipStatic CLI; in ChatGPT, a page goes up through the upload, as before. Either way it still needs no account, gives the claim link, and uses built-in password protection when asked. It also talks to you in plain words: what happened and what to do next, without technical terms or error logs."
+        "release_notes": "The listing now says what ShipStatic does: Upload HTML. Get a link. The upload tool is called Upload Deployment, the same name ShipStatic uses everywhere else. Publishing still needs no account, gives the claim link, and uses built-in password protection when asked."
       }
     }
   },
@@ -82,13 +82,13 @@
     "logo": "./assets/icon-1024.png",
     "longDescription": "Ask ChatGPT to make a page, a report or a small web app, and ShipStatic puts it online. You get a link you can share right away. You don't need an account. A site published without one stays up for 3 days, and its claim link lets you keep it. Want it private? Ask for built-in password protection, and visitors have to type the password before they see anything. If you have a ShipStatic account, connect it to keep every site, see them all and use your own domain.",
     "privacyPolicyURL": "https://www.shipstatic.com/privacy",
-    "shortDescription": "Deploy static sites instantly",
+    "shortDescription": "Upload HTML. Get a link.",
     "supportURL": "https://www.shipstatic.com/support",
     "termsOfServiceURL": "https://www.shipstatic.com/terms",
-    "websiteURL": "https://shipstatic.com"
+    "websiteURL": "https://www.shipstatic.com"
   },
   "mcpServers": "./.mcp.json",
   "name": "app-6a06f62b2f50819181136d58192063d1",
   "skills": "./skills/",
-  "version": "2.8.0"
+  "version": "2.12.3"
 }
