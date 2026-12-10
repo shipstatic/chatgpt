@@ -4,7 +4,7 @@ ShipStatic's plugin in OpenAI's Plugins Directory, shared by ChatGPT and
 Codex. It connects one MCP server, the hosted door at
 `https://mcp.shipstatic.com/gpt`.
 
-- **The listing:** https://chatgpt.com/plugins/plugin_asdk_app_6a06f62b2f50819181136d58192063d1
+- **The listing:** https://chatgpt.com/plugins/shipstatic
 - **Where it's managed:** https://platform.openai.com/plugins/manage/plugin_asdk_app_6a06f62b2f50819181136d58192063d1
 
 This repo holds no product code. The door is served by the hosted MCP in
