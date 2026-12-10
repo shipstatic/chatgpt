@@ -1,5 +1,5 @@
 {
-  "name": "@shipstatic/gpt-submission",
+  "name": "@shipstatic/chatgpt-submission",
   "private": true,
   "description": "ShipStatic in ChatGPT: the listing's package, and the preflight that holds the hosted /gpt door to what OpenAI's scan checks. The hosted MCP server lives in cloudflare/mcp. Internal tooling, intentionally version-less: the listing's version is in .codex-plugin/plugin.json.",
   "type": "module",
